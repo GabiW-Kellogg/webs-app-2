@@ -5,10 +5,13 @@ Rails.application.routes.draw do
   get("/bitcoins", {:controller => "bitcoins", :action => "index"})
 
   resources "companies"
+  # resource gives everything below
   # get("/companies", {:controller => "companies", :action => "index"})
+  # get("/companies/:id",{:controller})
+  # get("/companies", {:controller => "companies", :action => "index"})
+  # post("/companies",{:controller => "companies", :action })
   resources "contacts"
   # get("/contacts", {:controller => "contacts", :action => "index"})
-
   resources "posts"
   # get("/posts", {:controller => "posts", :action => "index"})
 end
